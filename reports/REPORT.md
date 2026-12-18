@@ -2,7 +2,7 @@
 
 ## 1. Запуск и воспроизведение
 
-Автор `lyrics_red`, базовый commit `bc7cb1a`. Для обеих итоговых конфигураций SHA-256 исходных файлов `f4493944a914e42bf41ec25a31ffa460d4d2100b5c044e0fc5314df25224cf18`. Запуск и команды экспериментов приведены в [README](../README.md).
+Автор `lyrics_red`. Базовый commit `bc7cb1a` (локальный SHA-256), на GitHub ему соответствует `e4cf160`. Исходники и результаты опубликованы в `6097ffd`. Для обеих итоговых конфигураций SHA-256 исходных файлов `f4493944a914e42bf41ec25a31ffa460d4d2100b5c044e0fc5314df25224cf18`. Запуск и команды экспериментов приведены в [README](../README.md).
 
 Apple M4 Pro, 48 ГБ RAM, Docker VM 2 CPU / 4 ГиБ. Python 3.12.12, PostgreSQL 16.12 + pgvector 0.8.1, FastAPI 0.115.12, ONNX Runtime 1.22.0, Jaeger 1.62.0, OpenTelemetry 1.39.1.
 
