@@ -1,0 +1,1200 @@
+[
+  {
+    "phase": "warmup",
+    "index": 0,
+    "user_id": "alice",
+    "query": "Сколько дней хранится корзина на Team?",
+    "status_code": 200,
+    "state": "completed",
+    "text": "Корзина на тарифе Team хранит удалённые файлы в течение **30 дней** [deleted_retention@2]. После истечения этого срока восстановление файлов средствами NimbusDesk становится невозможным.",
+    "ttft_ms": 19840.175404999172,
+    "events": [
+      {
+        "event": "request",
+        "data": {
+          "request_id": "2d44352e7ef14ef08c18fe9a1a310f59",
+          "state": "running",
+          "trace_id": "94fcba4b9359529c57727a251ef5dfa0"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "К"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "ор"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "з"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "ина"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " на"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " т"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "ар"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "иф"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "е"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " Team"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " х"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "ран"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "ит"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " удал"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "ён"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "ные"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " файл"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "ы"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " в"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " течение"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " **"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "3"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "0"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " дней"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "**"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " ["
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "deleted"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "_ret"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "ention"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "@"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "2"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "]."
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " После"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " ист"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "еч"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "ения"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " этого"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " с"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "р"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "ока"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " вос"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "станов"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "ление"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " файл"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "ов"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " средств"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "ами"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " Nimbus"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "Desk"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " становится"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " невоз"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "мож"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "ным"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "."
+        }
+      },
+      {
+        "event": "done",
+        "data": {
+          "request_id": "2d44352e7ef14ef08c18fe9a1a310f59",
+          "state": "completed",
+          "sources": [
+            {
+              "document_id": "deleted_retention",
+              "version": 2
+            }
+          ],
+          "proposal": null
+        }
+      }
+    ],
+    "request_id": "2d44352e7ef14ef08c18fe9a1a310f59",
+    "trace_id": "94fcba4b9359529c57727a251ef5dfa0",
+    "sources": [
+      {
+        "document_id": "deleted_retention",
+        "version": 2
+      }
+    ],
+    "proposal": null,
+    "duration_ms": 25203.98493799803,
+    "metrics": {
+      "cost": null,
+      "state": "completed",
+      "reason": null,
+      "pricing": null,
+      "retries": 0,
+      "ttft_ms": 19813.893181999447,
+      "trace_id": "94fcba4b9359529c57727a251ef5dfa0",
+      "llm_calls": 3,
+      "tool_calls": 1,
+      "duration_ms": 25177.640595000412,
+      "input_bytes": 31056,
+      "input_tokens": 5425,
+      "llm_attempts": [
+        {
+          "cost": null,
+          "retry": false,
+          "state": "completed",
+          "ttft_ms": null,
+          "provider": null,
+          "duration_ms": 7600.497293999069,
+          "http_status": 200,
+          "input_bytes": 9198,
+          "input_tokens": 1564,
+          "token_source": "provider",
+          "output_tokens": 33,
+          "response_model": "qwen3:14b",
+          "usage_incomplete": false,
+          "max_output_tokens": 500,
+          "estimated_input_tokens": 1808
+        },
+        {
+          "cost": null,
+          "retry": false,
+          "state": "completed",
+          "ttft_ms": null,
+          "provider": null,
+          "duration_ms": 10560.953166997933,
+          "http_status": 200,
+          "input_bytes": 12149,
+          "input_tokens": 2159,
+          "token_source": "provider",
+          "output_tokens": 50,
+          "response_model": "qwen3:14b",
+          "usage_incomplete": false,
+          "max_output_tokens": 500,
+          "estimated_input_tokens": 2488
+        },
+        {
+          "cost": null,
+          "retry": false,
+          "state": "completed",
+          "ttft_ms": 1076.1093680011982,
+          "duration_ms": 6437.821626001096,
+          "http_status": 200,
+          "input_bytes": 9709,
+          "input_tokens": 1702,
+          "token_source": "provider",
+          "output_tokens": 55,
+          "response_model": "qwen3:14b",
+          "usage_incomplete": false,
+          "max_output_tokens": 700,
+          "estimated_input_tokens": 1682
+        }
+      ],
+      "http_attempts": 0,
+      "output_tokens": 138,
+      "usage_estimated": false,
+      "usage_incomplete": false,
+      "reserved_output_tokens": 1700,
+      "cost_unavailable_reason": "Provider pricing is not configured"
+    }
+  },
+  {
+    "phase": "warmup",
+    "index": 1,
+    "user_id": "boris",
+    "query": "Какой действующий тариф у нашей организации?",
+    "status_code": 200,
+    "state": "completed",
+    "text": "Действующий тариф вашей организации — **Business**.",
+    "ttft_ms": 18934.053002001747,
+    "events": [
+      {
+        "event": "request",
+        "data": {
+          "request_id": "39cc4d50cc684e97be69f974b03e74a7",
+          "state": "running",
+          "trace_id": "9c5e4a019cd648061512b512e5c68a57"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "Д"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "ейств"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "ующ"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "ий"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " т"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "ар"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "иф"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " ваш"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "ей"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " организации"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " —"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " **"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "Business"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "**"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "."
+        }
+      },
+      {
+        "event": "done",
+        "data": {
+          "request_id": "39cc4d50cc684e97be69f974b03e74a7",
+          "state": "completed",
+          "sources": [],
+          "proposal": null
+        }
+      }
+    ],
+    "request_id": "39cc4d50cc684e97be69f974b03e74a7",
+    "trace_id": "9c5e4a019cd648061512b512e5c68a57",
+    "sources": [],
+    "proposal": null,
+    "duration_ms": 20213.37358800156,
+    "metrics": {
+      "cost": null,
+      "state": "completed",
+      "reason": null,
+      "pricing": null,
+      "retries": 0,
+      "ttft_ms": 18918.08049899919,
+      "trace_id": "9c5e4a019cd648061512b512e5c68a57",
+      "llm_calls": 3,
+      "tool_calls": 1,
+      "duration_ms": 20192.852019001293,
+      "input_bytes": 25679,
+      "input_tokens": 4331,
+      "llm_attempts": [
+        {
+          "cost": null,
+          "retry": false,
+          "state": "completed",
+          "ttft_ms": null,
+          "provider": null,
+          "duration_ms": 4119.352553996578,
+          "http_status": 200,
+          "input_bytes": 9214,
+          "input_tokens": 1563,
+          "token_source": "provider",
+          "output_tokens": 16,
+          "response_model": "qwen3:14b",
+          "usage_incomplete": false,
+          "max_output_tokens": 500,
+          "estimated_input_tokens": 1805
+        },
+        {
+          "cost": null,
+          "retry": false,
+          "state": "completed",
+          "ttft_ms": null,
+          "provider": null,
+          "duration_ms": 6030.291811999632,
+          "http_status": 200,
+          "input_bytes": 9589,
+          "input_tokens": 1644,
+          "token_source": "provider",
+          "output_tokens": 59,
+          "response_model": "qwen3:14b",
+          "usage_incomplete": false,
+          "max_output_tokens": 500,
+          "estimated_input_tokens": 1996
+        },
+        {
+          "cost": null,
+          "retry": false,
+          "state": "completed",
+          "ttft_ms": 8367.751318000956,
+          "duration_ms": 9640.013006999652,
+          "http_status": 200,
+          "input_bytes": 6876,
+          "input_tokens": 1124,
+          "token_source": "provider",
+          "output_tokens": 16,
+          "response_model": "qwen3:14b",
+          "usage_incomplete": false,
+          "max_output_tokens": 700,
+          "estimated_input_tokens": 1126
+        }
+      ],
+      "http_attempts": 1,
+      "output_tokens": 91,
+      "usage_estimated": false,
+      "usage_incomplete": false,
+      "reserved_output_tokens": 1700,
+      "cost_unavailable_reason": "Provider pricing is not configured"
+    }
+  },
+  {
+    "phase": "warmup",
+    "index": 2,
+    "user_id": "alice",
+    "query": "Разрешён ли файл 1200 МиБ по нашему текущему тарифу?",
+    "status_code": 200,
+    "state": "completed",
+    "text": "Файл размером 1200 МиБ не разрешён по вашему текущему тарифу, так как лимит хранилища составляет 500 ГиБ. Для загрузки файла такого размера потребуется увеличение лимита хранилища или переход на более высокий тариф.",
+    "ttft_ms": 21182.915080000384,
+    "events": [
+      {
+        "event": "request",
+        "data": {
+          "request_id": "ce77b02f64fe408c93ed862844a16bc4",
+          "state": "running",
+          "trace_id": "60b8faeb582e2bb8db90ac2d8f7203e1"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "Ф"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "айл"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " размер"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "ом"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " "
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "1"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "2"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "0"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "0"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " Ми"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "Б"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " не"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " раз"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "реш"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "ён"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " по"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " ваш"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "ем"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "у"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " текущ"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "ем"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "у"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " т"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "ар"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "иф"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "у"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": ","
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " так"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " как"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " л"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "им"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "ит"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " хр"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "ани"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "ли"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "ща"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " составляет"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " "
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "5"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "0"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "0"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " Г"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "и"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "Б"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "."
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " Для"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " заг"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "руз"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "ки"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " файла"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " такого"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " размер"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "а"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " потреб"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "уется"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " увели"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "ч"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "ение"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " л"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "им"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "ита"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " хр"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "ани"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "ли"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "ща"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " или"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " переход"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " на"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " более"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " выс"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "ок"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "ий"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": " т"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "ар"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "иф"
+        }
+      },
+      {
+        "event": "text",
+        "data": {
+          "text": "."
+        }
+      },
+      {
+        "event": "done",
+        "data": {
+          "request_id": "ce77b02f64fe408c93ed862844a16bc4",
+          "state": "completed",
+          "sources": [],
+          "proposal": null
+        }
+      }
+    ],
+    "request_id": "ce77b02f64fe408c93ed862844a16bc4",
+    "trace_id": "60b8faeb582e2bb8db90ac2d8f7203e1",
+    "sources": [],
+    "proposal": null,
+    "duration_ms": 26593.747111000994,
+    "metrics": {
+      "cost": null,
+      "state": "completed",
+      "reason": null,
+      "pricing": null,
+      "retries": 0,
+      "ttft_ms": 21159.731564999674,
+      "trace_id": "60b8faeb582e2bb8db90ac2d8f7203e1",
+      "llm_calls": 3,
+      "tool_calls": 1,
+      "duration_ms": 26570.476058997883,
+      "input_bytes": 25686,
+      "input_tokens": 4361,
+      "llm_attempts": [
+        {
+          "cost": null,
+          "retry": false,
+          "state": "completed",
+          "ttft_ms": null,
+          "provider": null,
+          "duration_ms": 4147.524733001774,
+          "http_status": 200,
+          "input_bytes": 9223,
+          "input_tokens": 1575,
+          "token_source": "provider",
+          "output_tokens": 16,
+          "response_model": "qwen3:14b",
+          "usage_incomplete": false,
+          "max_output_tokens": 500,
+          "estimated_input_tokens": 1812
+        },
+        {
+          "cost": null,
+          "retry": false,
+          "state": "completed",
+          "ttft_ms": null,
+          "provider": null,
+          "duration_ms": 15085.607226003049,
+          "http_status": 200,
+          "input_bytes": 9588,
+          "input_tokens": 1653,
+          "token_source": "provider",
+          "output_tokens": 87,
+          "response_model": "qwen3:14b",
+          "usage_incomplete": false,
+          "max_output_tokens": 500,
+          "estimated_input_tokens": 2004
+        },
+        {
+          "cost": null,
+          "retry": false,
+          "state": "completed",
+          "ttft_ms": 1521.5220880018023,
+          "duration_ms": 6930.149726002128,
+          "http_status": 200,
+          "input_bytes": 6875,
+          "input_tokens": 1133,
+          "token_source": "provider",
+          "output_tokens": 77,
+          "response_model": "qwen3:14b",
+          "usage_incomplete": false,
+          "max_output_tokens": 700,
+          "estimated_input_tokens": 1134
+        }
+      ],
+      "http_attempts": 1,
+      "output_tokens": 180,
+      "usage_estimated": false,
+      "usage_incomplete": false,
+      "reserved_output_tokens": 1700,
+      "cost_unavailable_reason": "Provider pricing is not configured"
+    }
+  }
+]

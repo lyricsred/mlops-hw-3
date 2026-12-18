@@ -1,0 +1,75 @@
+docker-compose up -d --wait postgres
+ Container mlops-hw-3-postgres-1 Running 
+ Container mlops-hw-3-postgres-1 Waiting 
+ Container mlops-hw-3-postgres-1 Healthy 
+docker-compose run --rm --build --no-deps agent python tools/validate_data.py
+time="2026-12-18T15:23:50+03:00" level=warning msg="buildx Docker CLI plugin not found: falling back to the classic builder. BuildKit-only build features (multi-arch, secrets, ssh, additional contexts, ...) will not be available"
+ Image mlops-hw-3-agent Building 
+ Image mlops-hw-3-agent Building 
+Sending build context to Docker daemon  82.85kB
+Step 1/16 : FROM python:3.12.12-slim-bookworm
+ ---> 593bd06efe90
+Step 2/16 : WORKDIR /app
+ ---> Using cache
+ ---> bffb3829e5af
+Step 3/16 : ENV PYTHONDONTWRITEBYTECODE=1
+ ---> Using cache
+ ---> 138c7f380ff7
+Step 4/16 : ENV PYTHONUNBUFFERED=1
+ ---> Using cache
+ ---> 6115f2e62e9b
+Step 5/16 : COPY requirements.txt .
+ ---> Using cache
+ ---> 8405b29cd7d2
+Step 6/16 : RUN pip install --no-cache-dir -r requirements.txt
+ ---> Using cache
+ ---> c9eb2c7cb586
+Step 7/16 : COPY config.toml .
+ ---> Using cache
+ ---> 088f015bfb66
+Step 8/16 : COPY agent/embeddings.py agent/
+ ---> Using cache
+ ---> 45a4532747e8
+Step 9/16 : RUN python -m agent.embeddings
+ ---> Using cache
+ ---> b4c4e76692e0
+Step 10/16 : COPY agent/ agent/
+ ---> Using cache
+ ---> d0dd823c2d9f
+Step 11/16 : COPY nimbusdesk/ nimbusdesk/
+ ---> Using cache
+ ---> 08f6d924f1fa
+Step 12/16 : COPY data/ data/
+ ---> Using cache
+ ---> 10507752fdd3
+Step 13/16 : COPY db/ db/
+ ---> Using cache
+ ---> c98d9a5da2c1
+Step 14/16 : COPY tools/ tools/
+ ---> Using cache
+ ---> f419a9d87e84
+Step 15/16 : COPY tests/ tests/
+ ---> Using cache
+ ---> 38327ca5b010
+Step 16/16 : LABEL com.docker.compose.image.builder=classic
+ ---> Using cache
+ ---> d2d62dc197e0
+Successfully built d2d62dc197e0
+Successfully tagged mlops-hw-3-agent:latest
+ Image mlops-hw-3-agent Built 
+ Image mlops-hw-3-agent Built 
+ Container mlops-hw-3-agent-run-d3c7cb1b1a45 Creating 
+ Container mlops-hw-3-agent-run-d3c7cb1b1a45 Created 
+OK: 27 documents; 22 current; 4 identities; 48 scenarios.
+Fixture consistency only; application correctness and LLM quality are not evaluated.
+docker-compose run --rm --no-deps -e OTEL_EXPORTER_OTLP_ENDPOINT= agent python -m pytest -q
+ Container mlops-hw-3-agent-run-aa017f1f709a Creating 
+ Container mlops-hw-3-agent-run-aa017f1f709a Created 
+.................................................                        [100%]
+=============================== warnings summary ===============================
+../usr/local/lib/python3.12/site-packages/starlette/testclient.py:37
+  /usr/local/lib/python3.12/site-packages/starlette/testclient.py:37: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = typing.Callable[[], typing.ContextManager[anyio.abc.BlockingPortal]]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+49 passed, 1 warning in 7.01s

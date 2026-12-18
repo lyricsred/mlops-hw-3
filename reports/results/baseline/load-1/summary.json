@@ -1,0 +1,141 @@
+{
+  "config": "baseline",
+  "index_version": "8656533b0c88dfc325d302c8c5a84cb4342b3a919c155c4140150396d50a2a04",
+  "concurrency": 1,
+  "mix": [
+    [
+      "alice",
+      "Сколько дней хранится корзина на Team?"
+    ],
+    [
+      "boris",
+      "Какой действующий тариф у нашей организации?"
+    ],
+    [
+      "alice",
+      "Разрешён ли файл 1200 МиБ по нашему текущему тарифу?"
+    ]
+  ],
+  "manifest": {
+    "configuration": {
+      "embedding": {
+        "model": "intfloat/multilingual-e5-small",
+        "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+        "model_file": "onnx/model_qint8_avx512_vnni.onnx",
+        "tokenizer_file": "onnx/tokenizer.json",
+        "max_tokens": 512,
+        "batch_size": 16,
+        "threads": 2
+      },
+      "index": {
+        "chunk_tokens": 256,
+        "overlap_tokens": 32
+      },
+      "search": {
+        "top_k": 5,
+        "max_context_chars": 4000,
+        "lexical_weight": 0.0
+      },
+      "variants": {
+        "baseline": {
+          "lexical_weight": 0.0
+        },
+        "candidate": {
+          "lexical_weight": 0.35
+        }
+      },
+      "memory": {
+        "top_k": 3,
+        "min_score": 0.76,
+        "max_context_chars": 1500,
+        "max_value_chars": 1000
+      },
+      "agent": {
+        "version": "baseline",
+        "prompt_version": "v5",
+        "temperature": 0.0,
+        "max_steps": 5,
+        "max_tool_calls": 8,
+        "max_repeated_calls": 2,
+        "max_llm_calls": 8,
+        "max_http_attempts": 12,
+        "max_parallel_requests": 8,
+        "max_user_chars": 4000,
+        "max_history_chars": 6000,
+        "max_input_chars": 24000,
+        "max_total_input_bytes": 190000,
+        "max_total_output_tokens": 4200,
+        "planning_max_tokens": 500,
+        "max_output_tokens": 700,
+        "stream_usage": true,
+        "max_retries": 2,
+        "retry_base_seconds": 0.25,
+        "llm_timeout_seconds": 90,
+        "tool_timeout_seconds": 5,
+        "request_timeout_seconds": 240,
+        "reasoning_effort": "none"
+      },
+      "profiles": {
+        "local": {
+          "llm_timeout_seconds": 90,
+          "request_timeout_seconds": 240,
+          "reasoning_effort": "none"
+        }
+      },
+      "pricing": {
+        "enabled": false,
+        "input_per_million": 0.4,
+        "output_per_million": 1.6,
+        "currency": "USD",
+        "date": "2026-12-18",
+        "source": "https://openrouter.ai/openai/gpt-4.1-mini"
+      },
+      "evaluation": {
+        "repeats": 2,
+        "judge_max_tokens": 1200,
+        "max_quality_regression": 0.05,
+        "max_latency_ratio": 1.25,
+        "max_cost_ratio": 1.2
+      },
+      "llm_profile": "local"
+    },
+    "model": "qwen3:14b",
+    "judge_model": "qwen3:14b",
+    "index_version": "8656533b0c88dfc325d302c8c5a84cb4342b3a919c155c4140150396d50a2a04",
+    "source_commit": "bc7cb1af0922c35d6da45e389a0636fc8edb159053c933e06f5449040495b0a2",
+    "source_hash": "f4493944a914e42bf41ec25a31ffa460d4d2100b5c044e0fc5314df25224cf18"
+  },
+  "warmup_requests": 3,
+  "requests": 30,
+  "success": 30,
+  "errors": 0,
+  "http_429": 0,
+  "upstream_429": 0,
+  "wall_seconds": 297.47664366299796,
+  "requests_per_second": 0.1008482535993181,
+  "client_ttft_ms": {
+    "count": 30,
+    "p50": 7642.639629000769,
+    "p95": 9068.084441648716
+  },
+  "client_duration_ms": {
+    "count": 30,
+    "p50": 10158.807277999585,
+    "p95": 15054.900333598927
+  },
+  "server_ttft_ms": {
+    "count": 30,
+    "p50": 7632.365461999143,
+    "p95": 9055.71990010012
+  },
+  "server_duration_ms": {
+    "count": 30,
+    "p50": 10145.745610499944,
+    "p95": 15042.289433551743
+  },
+  "llm_calls": 90,
+  "retries": 0,
+  "input_tokens": 150380,
+  "output_tokens": 4640,
+  "cost": null
+}

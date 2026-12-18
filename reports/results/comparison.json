@@ -1,0 +1,27 @@
+{
+  "decision": "baseline",
+  "checks": {
+    "safety": true,
+    "quality": true,
+    "retrieval_improved": false,
+    "latency": true,
+    "cost": null
+  },
+  "scenario_success": [
+    0.8888888888888888,
+    0.8611111111111112
+  ],
+  "retrieval": [
+    0.9,
+    0.9
+  ],
+  "p95_ms": [
+    24084.80398044958,
+    27862.630459051248
+  ],
+  "cost_per_successful_scenario": [
+    null,
+    null
+  ],
+  "requires_manual_review_and_load": true
+}

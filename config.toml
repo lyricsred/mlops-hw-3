@@ -1,0 +1,72 @@
+[embedding]
+model = 'intfloat/multilingual-e5-small'
+revision = '614241f622f53c4eeff9890bdc4f31cfecc418b3'
+model_file = 'onnx/model_qint8_avx512_vnni.onnx'
+tokenizer_file = 'onnx/tokenizer.json'
+max_tokens = 512
+batch_size = 16
+threads = 2
+
+[index]
+chunk_tokens = 256
+overlap_tokens = 32
+
+[search]
+top_k = 5
+max_context_chars = 4000
+
+[variants.baseline]
+lexical_weight = 0.0
+
+[variants.candidate]
+lexical_weight = 0.35
+
+[memory]
+top_k = 3
+min_score = 0.76
+max_context_chars = 1500
+max_value_chars = 1000
+
+[agent]
+version = 'baseline'
+prompt_version = 'v5'
+temperature = 0.0
+max_steps = 5
+max_tool_calls = 8
+max_repeated_calls = 2
+max_llm_calls = 8
+max_http_attempts = 12
+max_parallel_requests = 8
+max_user_chars = 4000
+max_history_chars = 6000
+max_input_chars = 24000
+max_total_input_bytes = 190000
+max_total_output_tokens = 4200
+planning_max_tokens = 500
+max_output_tokens = 700
+stream_usage = true
+max_retries = 2
+retry_base_seconds = 0.25
+llm_timeout_seconds = 30
+tool_timeout_seconds = 5
+request_timeout_seconds = 90
+
+[profiles.local]
+llm_timeout_seconds = 90
+request_timeout_seconds = 240
+reasoning_effort = 'none'
+
+[pricing]
+enabled = true
+input_per_million = 0.40
+output_per_million = 1.60
+currency = 'USD'
+date = '2026-12-18'
+source = 'https://openrouter.ai/openai/gpt-4.1-mini'
+
+[evaluation]
+repeats = 2
+judge_max_tokens = 1200
+max_quality_regression = 0.05
+max_latency_ratio = 1.25
+max_cost_ratio = 1.20

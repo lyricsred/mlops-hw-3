@@ -1,0 +1,6 @@
+NAME         ID              SIZE     PROCESSOR    CONTEXT    RUNNER      UNTIL              
+qwen3:14b    bdbd181c33f2    14 GB    100% GPU     32768      llamacpp    4 minutes from now    
+NAME         ID              SIZE      MODIFIED          
+qwen3:14b    bdbd181c33f2    9.3 GB    About an hour ago    
+ollama version is 0.40.22
+51539607552

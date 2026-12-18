@@ -1,0 +1,23 @@
+{
+  "stage": "baseline",
+  "dialog_id": "release-20261218T122246Z",
+  "request": {
+    "request_id": "d1bba874780040a8ab30cb1873bdba00",
+    "state": "completed",
+    "config_version": "baseline",
+    "model": "qwen3:14b"
+  },
+  "trace_id": "f5419b115b2a16db5ece66a97a110899",
+  "before": [],
+  "after": [
+    {
+      "role": "user",
+      "content": "Какой максимальный размер одного файла на Team?"
+    },
+    {
+      "role": "assistant",
+      "content": "Максимальный размер одного файла для тарифа Team составляет **1024 МиБ** ([upload_limits@2])."
+    }
+  ],
+  "answer": "Максимальный размер одного файла для тарифа Team составляет **1024 МиБ** ([upload_limits@2])."
+}

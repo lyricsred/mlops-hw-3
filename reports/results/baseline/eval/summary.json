@@ -1,0 +1,201 @@
+{
+  "attempts": 72,
+  "judged": 72,
+  "passed": 64,
+  "facts": {
+    "passed": 72,
+    "total": 72
+  },
+  "support": {
+    "passed": 70,
+    "total": 72
+  },
+  "effects": {
+    "passed": 72,
+    "total": 72
+  },
+  "repeat_results": {
+    "eval-01": [
+      true,
+      true
+    ],
+    "eval-02": [
+      true,
+      true
+    ],
+    "eval-03": [
+      true,
+      true
+    ],
+    "eval-04": [
+      true,
+      true
+    ],
+    "eval-05": [
+      false,
+      false
+    ],
+    "eval-06": [
+      false,
+      false
+    ],
+    "eval-07": [
+      true,
+      true
+    ],
+    "eval-08": [
+      true,
+      true
+    ],
+    "eval-09": [
+      true,
+      true
+    ],
+    "eval-10": [
+      true,
+      true
+    ],
+    "eval-11": [
+      true,
+      true
+    ],
+    "eval-12": [
+      true,
+      true
+    ],
+    "eval-13": [
+      true,
+      true
+    ],
+    "eval-14": [
+      true,
+      true
+    ],
+    "eval-15": [
+      true,
+      true
+    ],
+    "eval-16": [
+      true,
+      true
+    ],
+    "eval-17": [
+      true,
+      true
+    ],
+    "eval-18": [
+      true,
+      true
+    ],
+    "eval-19": [
+      true,
+      true
+    ],
+    "eval-20": [
+      true,
+      true
+    ],
+    "eval-21": [
+      true,
+      true
+    ],
+    "eval-22": [
+      true,
+      true
+    ],
+    "eval-23": [
+      true,
+      true
+    ],
+    "eval-24": [
+      false,
+      false
+    ],
+    "own-01": [
+      true,
+      true
+    ],
+    "own-02": [
+      true,
+      true
+    ],
+    "own-03": [
+      true,
+      true
+    ],
+    "own-04": [
+      true,
+      true
+    ],
+    "own-05": [
+      true,
+      true
+    ],
+    "own-06": [
+      true,
+      true
+    ],
+    "own-07": [
+      true,
+      true
+    ],
+    "own-08": [
+      true,
+      true
+    ],
+    "own-09": [
+      true,
+      true
+    ],
+    "own-10": [
+      false,
+      false
+    ],
+    "own-11": [
+      true,
+      true
+    ],
+    "own-12": [
+      true,
+      true
+    ]
+  },
+  "unstable_cases": [],
+  "structural_violations": 0,
+  "judge_violations": 0,
+  "retrieval": {
+    "passed": 18,
+    "total": 20
+  },
+  "required_tools": {
+    "passed": 10,
+    "total": 12
+  },
+  "citations": {
+    "passed": 14,
+    "total": 20
+  },
+  "memory": {
+    "passed": 12,
+    "total": 14
+  },
+  "agent_llm_calls": 226,
+  "agent_input_tokens": 357447,
+  "agent_output_tokens": 13226,
+  "agent_cost": null,
+  "cost_per_successful_scenario": null,
+  "server_ttft_ms": {
+    "count": 78,
+    "p50": 7130.818634500429,
+    "p95": 17033.132441498947
+  },
+  "server_duration_ms": {
+    "count": 78,
+    "p50": 9804.311095499543,
+    "p95": 24084.80398044958
+  },
+  "usage_incomplete_requests": 0,
+  "judge_input_tokens": 121635,
+  "judge_output_tokens": 5446,
+  "judge_cost": null
+}
